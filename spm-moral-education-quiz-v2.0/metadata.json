@@ -1,0 +1,5 @@
+{
+  "name": "SPM Moral Education Quiz",
+  "description": "An interactive, dual-language quiz application for Malaysian students preparing for their SPM Moral Education (Pendidikan Moral) exam. Features include a persistent timer, topic selection, and immediate feedback.",
+  "requestFramePermissions": []
+}
